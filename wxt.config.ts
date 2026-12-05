@@ -10,7 +10,10 @@ export default defineConfig({
     host_permissions: [
       'http://localhost:11434/*',
       'https://*.facebook.com/marketplace/*',
-      'https://*.craigslist.org/*'
+      'https://*.craigslist.org/*',
     ],
+  },
+  webExt: {
+    disabled: true,
   },
 });
